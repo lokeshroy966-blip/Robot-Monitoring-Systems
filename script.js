@@ -61,7 +61,7 @@ function updateDashboard(){
     const distance = rovers.reduce((sum, rover) => sum + rover.distance, 0);
 
     const onlineEl = document.getElementById("online-count");
-    const avgBatteryEl = document.getElementById("avg-battery") || document.getElementById("Average-battery");
+    const avgBatteryEl = document.getElementById("average-battery") || document.getElementById("avg-battery");
     const distanceEl = document.getElementById("total-distance") || document.getElementById("distance");
 
     if(onlineEl) onlineEl.textContent = `${onlineRovers}/${rovers.length}`;
@@ -79,4 +79,4 @@ function updateClock(){
     if(clock) clock.textContent = new Date().toLocaleTimeString();
 }
 updateClock();
-setInterval(updateClock,1000);a
+setInterval(updateClock,1000);
