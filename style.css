@@ -160,7 +160,7 @@ nav a:hover {
     color: #91a8c5;
     font-size: 12px;
 }
-#rover-search, #metric-heading select-searchrover on zone, #metric-heading select{
+#rover-search, #metric-heading select{
     background: #0b1627;
     border: 1px solid #2a4262;
     color: white;
